@@ -1,0 +1,120 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Novo clorador",
+        "description": "Informe os medidores de água e a pastilha usada.",
+        "data": {
+          "name": "Nome",
+          "meters": "Medidores de água",
+          "tablet_grams": "Peso de cada pastilha",
+          "tablet_count": "Pastilhas por carga",
+          "available_chlorine": "Cloro ativo",
+          "dose": "Dose de cloro na água",
+          "known_yield": "Rendimento conhecido da carga (opcional)",
+          "average_days": "Dias usados na média de consumo",
+          "initial_percent": "Quanto resta da pastilha atual"
+        },
+        "data_description": {
+          "meters": "Sensores de volume acumulado (m³, L) ou de vazão (L/min, m³/h). O consumo é somado: se dois medidores estão na mesma linha, escolha só um; de cada válvula, escolha só um sensor, de preferência o de volume acumulado.",
+          "available_chlorine": "Teor indicado no rótulo.",
+          "dose": "Usada só na estimativa inicial, até a primeira troca completa ensinar o rendimento real.",
+          "known_yield": "Se você já sabe quantos m³ uma carga rende, informe aqui no lugar da estimativa.",
+          "initial_percent": "100% se acabou de trocar. Abaixo disso, o ciclo atual é tratado como estimado e não entra no aprendizado."
+        }
+      }
+    },
+    "error": {
+      "no_meters": "Escolha ao menos um medidor.",
+      "invalid_unit": "Todos os medidores precisam ter unidade de volume (m³, L) ou de vazão (L/min, m³/h)."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Clorador",
+        "description": "O histórico de trocas é mantido.",
+        "data": {
+          "meters": "Medidores de água",
+          "tablet_grams": "Peso de cada pastilha",
+          "tablet_count": "Pastilhas por carga",
+          "available_chlorine": "Cloro ativo",
+          "dose": "Dose de cloro na água",
+          "known_yield": "Rendimento conhecido da carga (opcional)",
+          "average_days": "Dias usados na média de consumo"
+        },
+        "data_description": {
+          "meters": "Sensores de volume acumulado (m³, L) ou de vazão (L/min, m³/h). O consumo é somado: se dois medidores estão na mesma linha, escolha só um; de cada válvula, escolha só um sensor, de preferência o de volume acumulado.",
+          "available_chlorine": "Teor indicado no rótulo.",
+          "dose": "Usada só na estimativa inicial, até a primeira troca completa ensinar o rendimento real.",
+          "known_yield": "Se você já sabe quantos m³ uma carga rende, informe aqui no lugar da estimativa."
+        }
+      }
+    },
+    "error": {
+      "no_meters": "Escolha ao menos um medidor.",
+      "invalid_unit": "Todos os medidores precisam ter unidade de volume (m³, L) ou de vazão (L/min, m³/h)."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "remaining_percent": {
+        "name": "Vida útil da pastilha"
+      },
+      "replace_on": {
+        "name": "Previsão de troca"
+      },
+      "days_left": {
+        "name": "Dias restantes"
+      },
+      "treated_volume": {
+        "name": "Água tratada no ciclo"
+      },
+      "remaining_volume": {
+        "name": "Água restante até a troca"
+      },
+      "daily_average": {
+        "name": "Consumo médio diário"
+      },
+      "last_replacement": {
+        "name": "Última troca"
+      },
+      "capacity": {
+        "name": "Rendimento da carga"
+      }
+    },
+    "binary_sensor": {
+      "replace_due": {
+        "name": "Trocar pastilha"
+      },
+      "low_residual": {
+        "name": "Cloro residual baixo"
+      }
+    },
+    "number": {
+      "residual": {
+        "name": "Cloro residual medido"
+      },
+      "leftover": {
+        "name": "Sobra da pastilha na troca"
+      },
+      "alert_percent": {
+        "name": "Alertar com vida útil até"
+      },
+      "alert_days": {
+        "name": "Alertar com dias restantes até"
+      },
+      "min_residual": {
+        "name": "Cloro residual mínimo"
+      }
+    },
+    "button": {
+      "replaced": {
+        "name": "Troquei a pastilha"
+      },
+      "undo": {
+        "name": "Desfazer última troca"
+      }
+    }
+  }
+}

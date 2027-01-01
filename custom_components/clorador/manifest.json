@@ -1,0 +1,12 @@
+{
+  "domain": "clorador",
+  "name": "Clorador",
+  "codeowners": ["@andregoncalvespires"],
+  "config_flow": true,
+  "documentation": "https://github.com/andregoncalvespires/clorador",
+  "integration_type": "device",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/andregoncalvespires/clorador/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,25 @@
+{
+  "entity": {
+    "sensor": {
+      "remaining_percent": { "default": "mdi:circle-slice-5" },
+      "replace_on": { "default": "mdi:calendar-sync" },
+      "days_left": { "default": "mdi:calendar-clock" },
+      "treated_volume": { "default": "mdi:water-check" },
+      "remaining_volume": { "default": "mdi:water-minus" },
+      "daily_average": { "default": "mdi:chart-line" },
+      "last_replacement": { "default": "mdi:history" },
+      "capacity": { "default": "mdi:water-sync" }
+    },
+    "number": {
+      "residual": { "default": "mdi:test-tube" },
+      "leftover": { "default": "mdi:circle-slice-2" },
+      "alert_percent": { "default": "mdi:bell-cog" },
+      "alert_days": { "default": "mdi:bell-cog" },
+      "min_residual": { "default": "mdi:test-tube-off" }
+    },
+    "button": {
+      "replaced": { "default": "mdi:autorenew" },
+      "undo": { "default": "mdi:undo" }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "New chlorinator",
+        "description": "Choose the water meters and describe the tablet.",
+        "data": {
+          "name": "Name",
+          "meters": "Water meters",
+          "tablet_grams": "Weight of each tablet",
+          "tablet_count": "Tablets per load",
+          "available_chlorine": "Available chlorine",
+          "dose": "Chlorine dose in the water",
+          "known_yield": "Known yield of a load (optional)",
+          "average_days": "Days used for the average usage",
+          "initial_percent": "How much of the current tablet is left"
+        },
+        "data_description": {
+          "meters": "Total volume sensors (m³, L) or flow sensors (L/min, m³/h). Usage is added up: if two meters are on the same line, choose only one; from each valve choose a single sensor, preferably the total volume one.",
+          "available_chlorine": "Content stated on the label.",
+          "dose": "Only used for the initial estimate, until the first full replacement teaches the real yield.",
+          "known_yield": "If you already know how many m³ a load treats, enter it here instead of the estimate.",
+          "initial_percent": "100% if just replaced. Below that, the current cycle is treated as estimated and is not learned from."
+        }
+      }
+    },
+    "error": {
+      "no_meters": "Choose at least one meter.",
+      "invalid_unit": "Every meter needs a volume (m³, L) or flow (L/min, m³/h) unit."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Chlorinator",
+        "description": "The replacement history is kept.",
+        "data": {
+          "meters": "Water meters",
+          "tablet_grams": "Weight of each tablet",
+          "tablet_count": "Tablets per load",
+          "available_chlorine": "Available chlorine",
+          "dose": "Chlorine dose in the water",
+          "known_yield": "Known yield of a load (optional)",
+          "average_days": "Days used for the average usage"
+        },
+        "data_description": {
+          "meters": "Total volume sensors (m³, L) or flow sensors (L/min, m³/h). Usage is added up: if two meters are on the same line, choose only one; from each valve choose a single sensor, preferably the total volume one.",
+          "available_chlorine": "Content stated on the label.",
+          "dose": "Only used for the initial estimate, until the first full replacement teaches the real yield.",
+          "known_yield": "If you already know how many m³ a load treats, enter it here instead of the estimate."
+        }
+      }
+    },
+    "error": {
+      "no_meters": "Choose at least one meter.",
+      "invalid_unit": "Every meter needs a volume (m³, L) or flow (L/min, m³/h) unit."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "remaining_percent": {
+        "name": "Tablet life"
+      },
+      "replace_on": {
+        "name": "Expected replacement"
+      },
+      "days_left": {
+        "name": "Days left"
+      },
+      "treated_volume": {
+        "name": "Water treated this cycle"
+      },
+      "remaining_volume": {
+        "name": "Water left until replacement"
+      },
+      "daily_average": {
+        "name": "Average daily usage"
+      },
+      "last_replacement": {
+        "name": "Last replacement"
+      },
+      "capacity": {
+        "name": "Load yield"
+      }
+    },
+    "binary_sensor": {
+      "replace_due": {
+        "name": "Replace tablet"
+      },
+      "low_residual": {
+        "name": "Low residual chlorine"
+      }
+    },
+    "number": {
+      "residual": {
+        "name": "Measured residual chlorine"
+      },
+      "leftover": {
+        "name": "Tablet left at replacement"
+      },
+      "alert_percent": {
+        "name": "Alert at tablet life"
+      },
+      "alert_days": {
+        "name": "Alert at days left"
+      },
+      "min_residual": {
+        "name": "Minimum residual chlorine"
+      }
+    },
+    "button": {
+      "replaced": {
+        "name": "Tablet replaced"
+      },
+      "undo": {
+        "name": "Undo last replacement"
+      }
+    }
+  }
+}
